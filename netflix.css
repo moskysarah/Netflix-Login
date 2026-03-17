@@ -1,0 +1,342 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+}
+
+.hero-header{
+     color:#FFFF;
+    background-image:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,0.40),
+      rgba(0,0,0,0.40),
+      rgba(0,0,0,40)
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.30),
+      rgba(0,0,0,0.30),
+      rgba(0,0,0,30)
+    ),
+    
+    url("mes images/background-netflix.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -20px;
+    text-align: center;
+    height: 600px;
+}
+
+/* HEADER TOP */
+
+.header-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+ padding-top: 2rem; 
+}
+
+  #svg{
+    fill:currentColor;
+     display: block;
+      color: rgb(229,9,20);
+      width: 148px;
+      height: 40px;
+      margin-top: 10px;
+      margin-left: 4rem;
+      
+ }
+
+/* ACTIONS */
+
+.header-action{
+display:flex;
+align-items:center;
+margin-left: 2rem;
+gap:15px;
+}
+
+select{
+width:130px;
+height:32px;
+background-color:rgba(0,0,0,0.4);
+color:#fff;
+border:1px solid #777;
+border-radius:4px;
+padding:4px;
+
+}
+
+/* BUTTON LOGIN */
+
+#button-primary{
+width:110px;
+height:32px;
+border:none;
+border-radius:4px;
+background-color:#B1060E;
+color:#fff;
+font-weight:500;
+cursor:pointer;
+}
+
+/* HERO CONTENT */
+
+.header-content{
+text-align:center;
+margin-top:50px;
+}
+
+.header-content h1,
+.header-content h2{
+font-size:60px;
+font-weight:800;
+line-height:1.1;
+}
+
+#header-p{
+margin-top:15px;
+font-size:18px;
+font-weight:400;
+}
+
+/* FORM */
+
+.header-form{
+text-align:center;
+margin-top:35px;
+}
+
+.header-h3{
+font-size:16px;
+font-weight:400;
+margin-bottom:15px;
+}
+
+/* INPUT GROUP */
+
+.header-input{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+/* INPUT */
+
+input{
+width:320px;
+height:56px;
+border:1px solid rgb(80,80,80);
+background-color:rgba(0,0,0,0.6);
+border-radius:4px;
+font-size: 16px;
+color:#fff;
+padding:0 15px;
+}
+
+/* BUTTON START */
+
+#button-secondary{
+width:180px;
+height:56px;
+border:none;
+border-radius:4px;
+background-color:#B1060E;
+color:#fff;
+font-weight:600;
+font-size:18px;
+cursor:pointer;
+}
+
+/* Section film netflix */
+
+.first-section{
+    display: flex;
+    background-color: #000000;
+    gap: 2rem;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+ h2{
+    color:#FFFFFF;
+     margin-left: 1rem;
+     padding: 2rem;
+    
+} 
+.div-border{
+      background-color: #000000;
+      border-top:rgb(188, 6, 60) 3px solid
+    /* linear-gradient(
+      to top,
+      rgba(255, 24, 55, 0.4)
+      rgba(248, 72, 195, 0.4),
+      rgba(248, 20, 184, 0.4),
+    ),
+    ;  */
+
+}
+img{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    margin-top: 3rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.5);
+}
+ /* ---Second-section---- */
+
+.second-section{
+    display: flex;
+    color: #FFFFFF;
+    background-color: #000000;
+    /* background: linear-gradient(to bottom, #fb6d74 0%, #000 100%); */
+    gap: 1.5rem;
+    justify-content: center;
+    padding: 4rem 2rem;
+}
+
+.div-content, .background-gray {
+  position: relative;
+  background: linear-gradient(135deg, #1a1a1a 0%, #1c1931 50%, #1a1a1a 100%);
+  border-radius: 8px;
+  width: 300px;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2.5rem 1.5rem;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #333;
+}
+
+.div-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #e50914, #f5a623, #00a4cc, #e50914);
+  background-size: 300% 100%;
+  animation: gradientShift 2s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.div-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 48px rgba(229,9,20,0.4);
+}
+
+.div-content h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.2;
+}
+
+.div-content p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #ccc;
+  margin: 0;
+}
+
+.section-option{
+  display: grid;
+  justify-content: center;
+  background-color: #000000;
+  gap: 1rem;
+  padding: 2rem;
+}
+#background-gray{
+  background-color: #474545;
+  width: auto;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-container {
+    padding: 20px 20px;
+  }
+
+  .header-content h1,
+  .header-content h2 {
+    font-size: 40px;
+  }
+
+  input {
+    width: 250px;
+  }
+
+  #button-secondary {
+    width: 140px;
+    font-size: 16px;
+  }
+
+  .first-section,
+  .second-section {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  img {
+    width: 150px;
+    height: 200px;
+  }
+
+  .div-content {
+    width: 90%;
+    max-width: 350px;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-header {
+    height: 500px;
+  }
+
+  .header-content h1,
+  .header-content h2 {
+    font-size: 30px;
+  }
+
+  .header-input {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  #button-secondary {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
