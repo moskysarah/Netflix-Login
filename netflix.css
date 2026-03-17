@@ -210,9 +210,9 @@ img:hover {
 .div-content, .background-gray {
   position: relative;
   background: linear-gradient(135deg, #1a1a1a 0%, #1c1931 50%, #1a1a1a 100%);
-  border-radius: 8px;
-  width: 300px;
-  height: 420px;
+  border-radius: 15px;
+  width: 250px;
+  height: 350px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -231,7 +231,7 @@ img:hover {
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #e50914, #f5a623, #00a4cc, #e50914);
+  /* background: linear-gradient(90deg, #e50914, #f5a623, #00a4cc, #e50914); */
   background-size: 300% 100%;
   animation: gradientShift 2s ease infinite;
 }
@@ -247,8 +247,8 @@ img:hover {
 }
 
 .div-content h3 {
-  font-size: 1.8rem;
-  font-weight: 700;
+  font-size: 22px;
+  font-weight: 600;
   color: #fff;
   margin: 0 0 0.5rem 0;
   line-height: 1.2;
@@ -275,8 +275,71 @@ img:hover {
   align-items: center;
   justify-content: center;
 }
+
+.card {
+    position: relative;
+    width: 200px;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Le numéro dans l’image */
+.number {
+    position: absolute;
+    bottom: -10px;
+    left: -10px;
+
+    font-size: 80px;
+    font-weight: 900;
+    font-family: 'Arial Black', sans-serif;
+
+    color: black; /* intérieur noir */
+    -webkit-text-stroke: 3px white; /* contour blanc */
+
+    line-height: 1;
+}
+
+.faq {
+    background-color: black;
+    justify-items: center;
+    color: white;
+    padding: 50px 20px;
+    margin: auto;
+}
+
+.faq h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.faq-item {
+    background-color: #2d2d2d;
+    padding: 20px;
+    width:50rem ;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    background-color: #414141;
+}
+
+.icon {
+    font-size: 30px;
+    font-weight: bold;
+}
+
 /* Responsive Design */
-@media (max-width: 768px) {
+@media (max-width: 1200px) {
   .header-container {
     padding: 20px 20px;
   }
@@ -309,9 +372,68 @@ img:hover {
 
   .div-content {
     width: 90%;
+    grid-template-columns: 1fr;
     max-width: 350px;
     margin-top: 2rem;
   }
+}
+
+@media (max-width: 900px) {
+    .first-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .first-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #svg {
+        width: 120px;
+    }
+
+    .header-action {
+        display: flex;
+        gap: 10px;
+    }
+}
+@media (max-width: 600px) {
+    .header-content h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .header-content h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    #header-p {
+        text-align: center;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-input {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header-input input {
+        width: 100%;
+    }
+
+    #button-secondary {
+        width: 100%;
+    }
 }
 
 @media (max-width: 480px) {
@@ -340,3 +462,10 @@ img:hover {
   }
 }
 
+
+/* ----Responsive--Design---Mobile--- */
+
+
+@media (max-width : 590px) {
+  
+}
